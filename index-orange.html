@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anwar Shaik | Finance &amp; Compliance Operations</title>
+<meta name="description" content="Anwar Shaik: Finance and compliance operations manager with 10+ years in budgeting, KYC, audits, payments, CRM and automation.">
+<style>
+:root{
+  --bg:#15100c; --surface:rgba(255,255,255,.05); --surface2:rgba(255,255,255,.09); --line:rgba(255,255,255,.12);
+  --text:#eef2fb; --muted:#9aa7c4; --a:#ff8a3d; --b:#ffb347; --c:#ff6b35;
+  --grad:linear-gradient(120deg,var(--a),var(--b));
+  --shadow:0 18px 50px rgba(0,0,0,.35);
+}
+:root[data-theme="light"]{
+  --bg:#ffffff; --surface:rgba(255,255,255,.85); --surface2:#ffffff; --line:rgba(40,25,10,.12);
+  --text:#1d1712; --muted:#6b5f55; --a:#e8590c; --b:#f08c00; --c:#d9480f;
+  --shadow:0 14px 40px rgba(232,89,12,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.35;z-index:0;pointer-events:none;animation:float 18s ease-in-out infinite}
+.b1{width:420px;height:420px;background:var(--a);top:-120px;left:-100px}
+.b2{width:460px;height:460px;background:var(--b);bottom:-160px;right:-120px;animation-delay:-6s}
+.b3{width:260px;height:260px;background:var(--c);top:45%;left:55%;opacity:.18;animation-delay:-11s}
+@keyframes float{50%{transform:translate(40px,-30px) scale(1.08)}}
+:root[data-theme="light"] .blob{opacity:.22}
+
+.layout{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:330px 1fr;gap:28px;align-items:start}
+.side{position:sticky;top:28px;background:var(--surface);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+.avatar{width:92px;height:92px;border-radius:26px;background:var(--grad);display:grid;place-items:center;font-size:34px;font-weight:800;color:#fff;margin-bottom:18px;animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(232,89,12,.14)}}
+.side h1{font-size:28px;line-height:1.15}
+.typed{color:var(--a);font-weight:600;min-height:28px;margin:8px 0 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.typed::after{content:"|";animation:blink 1s steps(1) infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.status{display:inline-flex;gap:8px;align-items:center;font-size:12px;letter-spacing:.08em;padding:5px 12px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);margin-bottom:16px}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc97;position:relative}
+.dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #3ddc97;animation:ping 1.8s ease-out infinite}
+@keyframes ping{from{transform:scale(.6);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.about{color:var(--muted);font-size:15px;margin-bottom:20px}
+.links{display:grid;gap:10px}
+.pill{display:flex;justify-content:space-between;align-items:center;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);font-weight:600;font-size:14px;transition:transform .2s,border-color .2s}
+.pill:hover{transform:translateX(4px);border-color:var(--a)}
+.pill.main{background:var(--grad);color:#fff;border:0}
+.loc{margin-top:16px;color:var(--muted);font-size:13px}
+.theme{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface2);display:grid;place-items:center}
+
+main{display:grid;gap:22px;min-width:0}
+.card{background:var(--surface);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.card h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+.card h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+.metrics{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.m{background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:18px;position:relative;overflow:hidden;transition:transform .25s}
+.m:hover{transform:translateY(-5px)}
+.m::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--grad)}
+.m.w2{grid-column:span 2}.m.w3{grid-column:span 3}.m.w6{grid-column:span 6}
+.m .n{font-size:34px;font-weight:800;line-height:1.1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.m .l{color:var(--muted);font-size:13px;margin-top:6px}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);font-size:14px;font-weight:600;transition:.2s}
+.tab[aria-selected="true"]{background:var(--grad);color:#fff;border-color:transparent}
+.panel{display:none;animation:fade .45s ease}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.panel h3{font-size:21px}
+.pm{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin:4px 0 14px}
+.pm b{color:var(--a)}
+.panel ul{list-style:none;display:grid;gap:10px}
+.panel li{padding:12px 14px 12px 40px;background:var(--surface2);border:1px solid var(--line);border-radius:12px;position:relative;font-size:15px}
+.panel li::before{content:"";position:absolute;left:15px;top:19px;width:10px;height:10px;border-radius:3px;background:var(--grad);transform:rotate(45deg)}
+.panel li b{color:var(--text)}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.f{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);font-size:13px;font-weight:600}
+.f.on{border-color:var(--a);color:var(--a)}
+.skills{display:flex;flex-wrap:wrap;gap:9px}
+.s{padding:7px 14px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);font-size:14px;transition:opacity .3s,transform .3s,border-color .3s}
+.s.dim{opacity:.18;transform:scale(.96)}
+.s:not(.dim):hover{border-color:var(--b);transform:translateY(-2px)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.item{padding:14px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0;padding-bottom:0}
+.item b{display:block}
+.item span{color:var(--muted);font-size:14px}
+.cta{text-align:center;padding:36px 26px}
+.cta h3{font-size:26px;margin-bottom:8px}
+.cta p{color:var(--muted);margin-bottom:20px}
+.cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta a{padding:12px 22px;border-radius:12px;font-weight:700;border:1px solid var(--line);background:var(--surface2);transition:transform .2s}
+.cta a.main{background:var(--grad);color:#fff;border:0}
+.cta a:hover{transform:translateY(-3px)}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:6px}
+
+@media(max-width:940px){
+  .layout{grid-template-columns:1fr}
+  .side{position:relative;top:0}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .m.w2,.m.w3{grid-column:span 1}.m.w6{grid-column:span 2}
+  .two{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<div class="layout">
+  <aside class="side">
+    <button class="theme" id="theme" aria-label="Switch light or dark theme">☾</button>
+    <div class="avatar">AS</div>
+    <div class="status"><span class="dot"></span>OPEN TO NEW ROLES</div>
+    <h1>Anwar Shaik</h1>
+    <div class="typed" id="typed" aria-label="Finance and compliance operations"></div>
+    <p class="about">10+ years running operations for a global edtech network of 8L+ freelance experts: budgets, KYC and audits, payouts, and the CRM, RPA and dashboards that keep it audit-ready.</p>
+    <div class="links">
+      <a class="pill main" href="mailto:shaikanwar0595@gmail.com">Email me <span>→</span></a>
+      <a class="pill" href="https://www.linkedin.com/in/anwar-shaik-493745108/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="card reveal">
+      <h2>Impact in numbers</h2>
+      <div class="metrics">
+        <div class="m w3"><div class="n" data-to="30" data-pre="INR " data-suf=" Cr">0</div><div class="l">Annual budget planned and managed</div></div>
+        <div class="m w3"><div class="n" data-to="8" data-suf="L+">0</div><div class="l">KYC applications processed</div></div>
+        <div class="m w2"><div class="n" data-to="44" data-suf="%">0</div><div class="l">Lower cost per acquisition</div></div>
+        <div class="m w2"><div class="n" data-to="68" data-suf="%">0</div><div class="l">Higher team productivity</div></div>
+        <div class="m w2"><div class="n">~1.5–2 Cr</div><div class="l">Monthly expert payouts managed (INR)</div></div>
+        <div class="m w2"><div class="n" data-to="8" data-suf="L+">0</div><div class="l">Freelance experts in the network</div></div>
+        <div class="m w2"><div class="n" data-to="15" data-suf="+">0</div><div class="l">People led in one team</div></div>
+        <div class="m w2"><div class="n" data-to="10" data-suf="+ yrs">0</div><div class="l">Operations experience</div></div>
+        <div class="m w6"><div class="n" data-to="20000" data-suf="+">0</div><div class="l">Person-hours saved annually through automation</div></div>
+      </div>
+    </section>
+
+    <section class="card reveal">
+      <h2>Experience</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-p="0">2022 – Now</button>
+        <button class="tab" role="tab" aria-selected="false" data-p="1">2017 – 2022</button>
+        <button class="tab" role="tab" aria-selected="false" data-p="2">2016</button>
+      </div>
+      <div class="panel on" data-p="0">
+        <h3>Associate Manager – Digital Operations</h3>
+        <div class="pm"><b>Chegg Inc.</b><span>May 2022 – Present</span></div>
+        <ul>
+          <li><b>Finance &amp; budgeting:</b> planned and managed an annual budget of INR 30 Cr covering expert payouts, KYC verification fees, Zoho platform and customer-portal licences and campaign costs; tracked spend against plan, built budget and ROI dashboards, supported forecasting and month-end reporting.</li>
+          <li><b>KYC &amp; audit:</b> processed 8L+ KYC applications using Zoop.one KYCHub and face identification, backed by quality audits.</li>
+          <li><b>Payments:</b> managed monthly expert payouts of about INR 1.5–2 Cr with documentation and reconciliation controls.</li>
+          <li><b>Support desk &amp; escalations:</b> ran the Zoho Desk support desk with ticket triage, escalation handling and SLA-based resolution.</li>
+          <li><b>Automation &amp; BI:</b> built and led the CRM &amp; Automation team; deployed RPA and BI dashboards that cut manual work and errors, saving an estimated 20,000 person-hours annually.</li>
+          <li><b>Data governance:</b> set data-audit standards and hygiene protocols across multi-country operations.</li>
+        </ul>
+      </div>
+      <div class="panel" data-p="1">
+        <h3>Team Lead – CRM &amp; Automation</h3>
+        <div class="pm"><b>Chegg Inc.</b><span>Jan 2017 – May 2022</span></div>
+        <ul>
+          <li>Owned the cost budget; reduced cost per acquisition by 44% and lifted team productivity by 68%.</li>
+          <li>Ran the partner deal process end to end: strategy, sourcing, analysis, negotiation and implementation.</li>
+          <li>Published campaign performance dashboards and insights in Tableau and Zoho Analytics.</li>
+          <li>Led a team of 15+ supporting a network of 8L+ freelance experts; administered the CRM and its email, SMS, WhatsApp and voice workflows.</li>
+          <li>Recognised as Star Performer (2019) and with the Lead by Example award (2021).</li>
+        </ul>
+      </div>
+      <div class="panel" data-p="2">
+        <h3>Sr. Associate – Operations</h3>
+        <div class="pm"><b>Chegg Inc.</b><span>May 2016 – Dec 2016</span></div>
+        <ul>
+          <li>Processed freelancer payments, maintained payment documentation and produced weekly MIS reports.</li>
+          <li>Onboarded and activated freelancers and launched an in-house referral programme.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card reveal">
+      <h2>Skills <small style="text-transform:none;letter-spacing:0;font-weight:400">· tap a filter</small></h2>
+      <div class="filters">
+        <button class="f on" data-f="all">All</button>
+        <button class="f" data-f="fin">Finance</button>
+        <button class="f" data-f="kyc">KYC &amp; Audit</button>
+        <button class="f" data-f="tech">Tools &amp; Automation</button>
+        <button class="f" data-f="lead">Leadership</button>
+      </div>
+      <div class="skills">
+        <span class="s" data-c="fin">Budget Planning</span><span class="s" data-c="fin">Cost Control</span><span class="s" data-c="fin">Forecasting</span><span class="s" data-c="fin">Variance Tracking</span><span class="s" data-c="fin">Month-End Reporting</span><span class="s" data-c="fin">MIS Reporting</span><span class="s" data-c="fin">Payout Reconciliation</span>
+        <span class="s" data-c="kyc">KYC / CDD</span><span class="s" data-c="kyc">Quality Audits</span><span class="s" data-c="kyc">Data Governance</span><span class="s" data-c="kyc">SOPs &amp; Internal Controls</span><span class="s" data-c="kyc">Zoop.one KYCHub</span>
+        <span class="s" data-c="tech">Power BI</span><span class="s" data-c="tech">Tableau</span><span class="s" data-c="tech">SQL</span><span class="s" data-c="tech">Python (working)</span><span class="s" data-c="tech">Advanced Excel</span><span class="s" data-c="tech">RPA</span><span class="s" data-c="tech">Zoho CRM · Creator · Desk · Analytics</span>
+        <span class="s" data-c="lead">Team Management</span><span class="s" data-c="lead">Change Management</span><span class="s" data-c="lead">Vendor &amp; Partner Management</span><span class="s" data-c="lead">Stakeholder Management</span><span class="s" data-c="lead">Escalation Handling</span><span class="s" data-c="lead">Lean Six Sigma</span>
+      </div>
+    </section>
+
+    <section class="two reveal">
+      <div class="card">
+        <h2>Certification</h2>
+        <div class="item"><b>Lean Six Sigma – Green Belt</b><span>KPMG in India · 2022</span></div>
+      </div>
+      <div class="card">
+        <h2>Education</h2>
+        <div class="item"><b>B.Tech, Computer Science Engineering</b><span>Avanthi Engineering College (JNTU) · 2014</span></div>
+      </div>
+    </section>
+
+    <section class="card cta reveal">
+      <h3>Let's talk</h3>
+      <p>Open to FP&amp;A, finance operations, KYC/compliance and automation roles.</p>
+      <div class="row">
+        <a class="main" href="mailto:shaikanwar0595@gmail.com">shaikanwar0595@gmail.com</a>
+        <a href="https://www.linkedin.com/in/anwar-shaik-493745108/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+    <footer>© Anwar Shaik</footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var tb=document.getElementById('theme');try{var t=localStorage.getItem('theme');if(t)root.dataset.theme=t;}catch(e){}
+  tb.textContent=root.dataset.theme==='light'?'☾':'☀';
+  document.getElementById('theme').onclick=function(){
+    var n=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=n;this.textContent=n==="light"?"☾":"☀";
+    try{localStorage.setItem('theme',n)}catch(e){}
+  };
+
+  // typing effect
+  var words=['Finance & Compliance Operations','Budgeting & FP&A','KYC, Audit & Payments','CRM & Automation'];
+  var el=document.getElementById('typed'),w=0,i=0,del=false;
+  if(reduce){el.textContent=words[0];}else{(function tick(){
+    var s=words[w];el.textContent=s.slice(0,i);
+    if(!del&&i===s.length){del=true;return setTimeout(tick,1600);}
+    if(del&&i===0){del=false;w=(w+1)%words.length;}
+    i+=del?-1:1;setTimeout(tick,del?28:55);
+  })();}
+
+  // scroll reveal + count-up
+  function count(n){
+    var to=+n.dataset.to,pre=n.dataset.pre||'',suf=n.dataset.suf||'';
+    if(reduce){n.textContent=pre+to.toLocaleString('en-IN')+suf;return;}
+    var st=null;(function step(ts){st=st||ts;var p=Math.min((ts-st)/1200,1),e=1-Math.pow(1-p,3);
+      n.textContent=pre+Math.round(to*e).toLocaleString('en-IN')+suf;if(p<1)requestAnimationFrame(step);})(performance.now());
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;e.target.classList.add('in');
+    e.target.querySelectorAll('[data-to]').forEach(count);io.unobserve(e.target);
+  });},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(x){io.observe(x);});
+
+  // experience tabs
+  var tabs=document.querySelectorAll('.tab'),panels=document.querySelectorAll('.panel');
+  tabs.forEach(function(b){b.onclick=function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected',x===b);});
+    panels.forEach(function(p){p.classList.toggle('on',p.dataset.p===b.dataset.p);});
+  };});
+
+  // skill filters
+  var fs=document.querySelectorAll('.f'),ss=document.querySelectorAll('.s');
+  fs.forEach(function(b){b.onclick=function(){
+    fs.forEach(function(x){x.classList.toggle('on',x===b);});
+    ss.forEach(function(s){s.classList.toggle('dim',b.dataset.f!=='all'&&s.dataset.c!==b.dataset.f);});
+  };});
+})();
+</script>
+</body>
+</html>
